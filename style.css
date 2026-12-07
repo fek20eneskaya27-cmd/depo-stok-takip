@@ -1,0 +1,70 @@
+/* Mobil öncelikli sade arayüz */
+:root {
+  --ana: #1f5fa8; --ana-koyu: #174a85; --zemin: #f3f5f8; --kart: #ffffff;
+  --yazi: #1c2430; --soluk: #5d6b7c; --cizgi: #d9dfe7;
+  --hata: #b3261e; --hata-zemin: #fdecea; --uyari: #8a5a00; --uyari-zemin: #fff4d6;
+  --tamam: #1b6e3c; --tamam-zemin: #e5f5ea;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--zemin); color: var(--yazi); font-size: 16px; line-height: 1.4; }
+#app { max-width: 560px; margin: 0 auto; padding: 12px 12px 48px; }
+
+header.ust { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+header.ust h1 { font-size: 1.15rem; margin: 0; flex: 1; }
+header.ust .kim { font-size: .8rem; color: var(--soluk); text-align: right; }
+
+.kart { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
+.kart h2 { font-size: 1rem; margin: 0 0 8px; }
+.bos { color: var(--soluk); text-align: center; padding: 20px 0; }
+
+button, .dugme { font: inherit; border: 1px solid var(--cizgi); background: var(--kart); color: var(--yazi);
+  border-radius: 10px; padding: 12px 14px; min-height: 48px; cursor: pointer; }
+button.ana { background: var(--ana); border-color: var(--ana); color: #fff; font-weight: 600; width: 100%; }
+button.ana:active { background: var(--ana-koyu); }
+button.tehlike { color: var(--hata); border-color: var(--hata); }
+button.kucuk { min-height: 36px; padding: 6px 10px; font-size: .85rem; }
+button.geri { min-height: 40px; padding: 8px 12px; }
+button:disabled { opacity: .55; cursor: wait; }
+
+.menu { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.menu button { min-height: 76px; font-weight: 600; text-align: left; position: relative; }
+.menu button small { display: block; font-weight: 400; color: var(--soluk); font-size: .78rem; margin-top: 2px; }
+.rozet { position: absolute; top: 8px; right: 8px; background: var(--hata); color: #fff; border-radius: 999px;
+  font-size: .75rem; padding: 2px 8px; }
+
+label { display: block; font-size: .85rem; color: var(--soluk); margin: 10px 0 4px; }
+input, select, textarea { font: inherit; width: 100%; padding: 12px; border: 1px solid var(--cizgi);
+  border-radius: 10px; background: #fff; color: var(--yazi); min-height: 48px; }
+textarea { min-height: 72px; resize: vertical; }
+.yan { display: flex; gap: 8px; }
+.yan > * { flex: 1; }
+.onay-satir { display: flex; gap: 10px; align-items: flex-start; margin: 12px 0; font-size: .95rem; color: var(--yazi); }
+.onay-satir input { width: 24px; min-height: 24px; height: 24px; flex: none; margin-top: 2px; }
+
+.mesaj { border-radius: 10px; padding: 12px; margin: 10px 0; font-size: .95rem; }
+.mesaj.hata { background: var(--hata-zemin); color: var(--hata); border: 1px solid #f3c0bb; }
+.mesaj.uyari { background: var(--uyari-zemin); color: var(--uyari); border: 1px solid #ecd28a; }
+.mesaj.tamam { background: var(--tamam-zemin); color: var(--tamam); border: 1px solid #b4dcc0; }
+
+.liste { list-style: none; margin: 0; padding: 0; }
+.liste li { padding: 10px 0; border-bottom: 1px solid var(--cizgi); }
+.liste li:last-child { border-bottom: 0; }
+.liste li.tikla { cursor: pointer; }
+.satir { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.satir .sag { text-align: right; white-space: nowrap; font-weight: 600; }
+.alt { font-size: .82rem; color: var(--soluk); }
+.kod { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85rem; color: var(--soluk); }
+.etiket { display: inline-block; font-size: .72rem; font-weight: 600; border-radius: 6px; padding: 2px 7px;
+  background: #e8eef6; color: var(--ana-koyu); }
+.etiket.kirmizi { background: var(--hata-zemin); color: var(--hata); }
+.etiket.sari { background: var(--uyari-zemin); color: var(--uyari); }
+.etiket.yesil { background: var(--tamam-zemin); color: var(--tamam); }
+.iptalli { text-decoration: line-through; color: var(--soluk); }
+
+dl.ozet { margin: 0 0 14px; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; }
+dl.ozet dt { color: var(--soluk); font-size: .85rem; }
+dl.ozet dd { margin: 0; font-weight: 600; text-align: right; }
+.buyuk { font-size: 1.6rem; font-weight: 700; }
+.bosluk { height: 8px; }
+
