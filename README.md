@@ -2,7 +2,7 @@
 
 CENG 409 Sistem Analizi ve Tasarımı dönem projesi. Hızlı teslimat market deposu için mobil uyumlu stok takip uygulaması: mal kabul, stok çıkışı, konumlar arası transfer, sayım ve stok sorgulama.
 
-- **Canlı uygulama:** _yayınlandığında eklenecek_
+- **Canlı uygulama:** https://depo-stok-takip-nine.vercel.app/
 - **Test hesapları:** iki rol vardır (depo personeli, depo sorumlusu). Giriş bilgileri öğretim elemanına ayrıca iletilir.
 
 ## Kullanılan teknoloji
